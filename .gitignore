@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Vite build output
+dist/
+
+# Playwright artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Environment & OS files
+.env
+.env.local
+.DS_Store
