@@ -4,15 +4,15 @@
 • @returns {string} The formatted greeting.
 */
 export function formatGreeting(name) {
-return Welcome to ${name.trim()};
+  return `Welcome to ${name.trim()}`;
 }
 /**
 • Initializes page interactivity once the DOM is ready.
 • @returns {void}
 */
 export function init() {
-document.documentElement.dataset.jsReady = 'true';
+  document.documentElement.dataset.jsReady = 'true';
 }
 if (typeof document !== 'undefined') {
-init();
+  init();
 }
